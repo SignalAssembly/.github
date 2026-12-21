@@ -4,7 +4,7 @@ Signal Assembly builds operational software for work that has to be right.
 
 ## Products
 
-- [Actual Files](https://signalassembly.com/products/actual-files) - a power-user file manager for desktop, with iOS and Android in development. The free Founding Alpha is available for macOS and Linux; Windows builds are in validation.
+- [Actual Files](https://signalassembly.com/products/actual-files) - a power-user file manager for macOS, Windows, Linux, iPad and Android. Coming soon; it is in private alpha preparation and not yet available to download or buy.
 - [Actual Dictation](https://signalassembly.com/products/actual-dictation) - private, on-device voice-to-text designed to type into the app you are using.
 - [Actual Pipeline](https://signalassembly.com/products/actual-pipeline) - operational intelligence for source-grounded work, decision history, and agent-assisted operations.
 
