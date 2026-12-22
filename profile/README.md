@@ -1,13 +1,17 @@
 # Signal Assembly
 
-Signal Assembly builds operational software for work that has to be right.
+Focused software for people who need their tools to be exact.
 
-## Products
+## Actual Files
 
-- [Actual Files](https://signalassembly.com/products/actual-files) - a power-user file manager for macOS, Windows, Linux, iPad and Android. Coming soon; it is in private alpha preparation and not yet available to download or buy.
-- [Actual Dictation](https://signalassembly.com/products/actual-dictation) - private, on-device voice-to-text designed to type into the app you are using.
-- [Actual Pipeline](https://signalassembly.com/products/actual-pipeline) - operational intelligence for source-grounded work, decision history, and agent-assisted operations.
+A dual-pane file manager for macOS, Windows, Linux, iPad and Android that agents can operate in plain view. It is coming soon and is not yet available to download or buy.
 
-Product source repositories are private. Public repositories in this organization contain only explicitly published integrations and distribution metadata.
+- [Product page](https://signalassembly.com/products/actual-files)
+- [Roadmap](https://signalassembly.com/roadmap/actual-files)
+- [Changelog](https://signalassembly.com/changelog)
 
-[Products](https://signalassembly.com/products) | [Company](https://signalassembly.com/company) | [Contact](https://signalassembly.com/contact)
+## This organization
+
+Product source code is private. The public repositories here hold package-manager metadata: the [Homebrew tap](https://github.com/SignalAssembly/homebrew-tap) and the [Scoop bucket](https://github.com/SignalAssembly/scoop-bucket).
+
+[signalassembly.com](https://signalassembly.com) · [YouTube](https://www.youtube.com/@signal-assembly) · [X](https://x.com/signal_assembly) · [LinkedIn](https://www.linkedin.com/company/signal-assembly)
